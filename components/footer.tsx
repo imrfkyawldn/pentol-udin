@@ -7,11 +7,14 @@ export default function Footer() {
   return (
     <footer className="bg-primary text-primary-foreground border-t border-border">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8 text-center md:text-left">
+          
           {/* Brand */}
           <div className="md:col-span-1">
             <h3 className="font-bold text-lg mb-2">Pentol Cak Udin</h3>
-            <p className="text-sm opacity-90">Pentol berkualitas tinggi dengan cita rasa autentik.</p>
+            <p className="text-sm opacity-90">
+              Pentol berkualitas tinggi dengan cita rasa autentik.
+            </p>
           </div>
 
           {/* Quick Links */}
@@ -43,7 +46,7 @@ export default function Footer() {
 
           {/* Jam Operasional */}
           <div>
-            <h4 className="font-semibold mb-4 text-base flex items-center gap-2">
+            <h4 className="font-semibold mb-4 text-base flex items-center justify-center md:justify-start gap-2">
               <Clock className="w-5 h-5" />
               Jam Operasional
             </h4>
@@ -56,7 +59,7 @@ export default function Footer() {
 
           {/* Contact */}
           <div>
-            <h4 className="font-semibold mb-4 text-base flex items-center gap-2">
+            <h4 className="font-semibold mb-4 text-base flex items-center justify-center md:justify-start gap-2">
               <Phone className="w-5 h-5" />
               Hubungi Kami
             </h4>
@@ -66,13 +69,13 @@ export default function Footer() {
                   href="https://wa.me/+6285235598750"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hover:underline opacity-90 hover:opacity-100 flex items-center gap-2"
+                  className="hover:underline opacity-90 hover:opacity-100 flex items-center justify-center md:justify-start gap-2"
                 >
                   <MessageCircle className="w-4 h-4" />
                   +62 852 3559 8750
                 </a>
               </li>
-              <li className="opacity-90 flex items-center gap-2">
+              <li className="opacity-90 flex items-center justify-center md:justify-start gap-2">
                 <MapPin className="w-4 h-4" />
                 Jl. Trunojoyo No.59, Banyu Ajuh
               </li>
@@ -82,7 +85,9 @@ export default function Footer() {
 
         {/* Divider */}
         <div className="border-t border-primary-foreground/20 pt-6">
-          <p className="text-center text-sm opacity-75">© 2025 Pentol Cak Udin. Semua hak dilindungi.</p>
+          <p className="text-center text-sm opacity-75">
+            © 2025 Pentol Cak Udin. Semua hak dilindungi.
+          </p>
         </div>
       </div>
     </footer>
